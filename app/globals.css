@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sepia-bg: #f9f5ea;
+    --sepia-paper: #f4ecd8;
+    --sepia-border: #8b6f47;
+    --ink-black: #1a1510;
+  }
+}
+
+/* 1919 Gazete Dönem Tipografisi ve Baskı Stilleri */
+.font-newspaper-masthead {
+  font-family: 'Cinzel', Georgia, serif;
+  letter-spacing: 0.08em;
+}
+
+.font-newspaper-serif {
+  font-family: 'Newsreader', 'Times New Roman', serif;
+}
+
+.newspaper-paper {
+  background-color: #f7f1df;
+  background-image: 
+    radial-gradient(#e5dcbe 15%, transparent 16%),
+    radial-gradient(#e8dfc2 15%, transparent 16%);
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
+}
+
+.vintage-double-border {
+  border: 4px double #3a2e22;
+}
+
+.vintage-thick-border {
+  border-top: 3px solid #2b2218;
+  border-bottom: 3px solid #2b2218;
+}
+
+.drop-cap::first-letter {
+  font-size: 3.25em;
+  float: left;
+  line-height: 0.8;
+  margin-right: 0.15em;
+  margin-top: 0.05em;
+  font-family: 'Cinzel', Georgia, serif;
+  font-weight: 700;
+  color: #5c1813;
+}
+
+/* Yazıcı / PDF Çıktı Ayarı */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #gazete-baski-alani, #gazete-baski-alani * {
+    visibility: visible;
+  }
+  #gazete-baski-alani {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

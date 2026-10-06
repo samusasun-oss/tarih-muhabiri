@@ -1,0 +1,6 @@
+{
+  "name": "Tarih Muhabiri",
+  "description": "Tarih dersleri için belgelere dayalı muhabir röportajı, 1919 dönemi gazete sayfası ve iki sesli podcast hazırlayan eğitim uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
